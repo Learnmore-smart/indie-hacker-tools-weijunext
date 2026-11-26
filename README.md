@@ -110,6 +110,7 @@
 | [Next-Auth v4](https://next-auth.js.org/) | |
 | [Next-Auth v5](https://authjs.dev/getting-started/introduction) | v5 配置和 v4 不同，请注意区分<br> [v5 Demo](https://github.com/hafizn07/next-auth-v5-advanced-guide-2024) |
 | [Logto](https://github.com/logto-io/logto) | 登录鉴权，有云端版和开源的私有化部署版 |
+| [Scalekit SaaSKit](https://www.scalekit.com/auth-for-saas) | B2B SaaS 登录鉴权：用户管理、企业 SSO（SAML/OIDC）、SCIM、RBAC |
 
 ### 支付
 
